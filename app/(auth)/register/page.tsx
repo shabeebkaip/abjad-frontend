@@ -82,9 +82,8 @@ const SUBJECT_OPTIONS: { label: string; value: string }[] = [
   { label: "Other",              value: "other" },
 ];
 
-// SRD 3.1.1 — 4 school types; values match backend enum (school-profile.model.ts).
+// 3 school types (client asked to drop "Government" — Abjad is for private schools). Backend enum keeps "government" so legacy records still load.
 const SCHOOL_TYPE_OPTIONS: { label: string; value: string }[] = [
-  { label: "Government",   value: "government"   },
   { label: "Private",      value: "private"      },
   { label: "International",value: "international" },
   { label: "Ahli",         value: "ahli"         },

@@ -42,7 +42,8 @@ import { formatDate as formatDateIntl } from "@/lib/i18n/format";
 
 // ─── Constants ────────────────────────────────────────────────────────────────
 
-const SCHOOL_TYPES = ["government", "private", "international", "ahli"] as const;
+// "government" intentionally not selectable (client request); legacy records still read fine.
+const SCHOOL_TYPES = ["private", "international", "ahli"] as const;
 const EDUCATION_LEVELS = ["elementary", "middle", "high", "k12", "mixed"] as const;
 // SRD 3.1.1 — 5 curriculum options taught in KSA schools.
 const CURRICULA = ["saudi", "british", "american", "ib", "cambridge"] as const;
