@@ -15,6 +15,9 @@ export interface CommonTranslations {
   legal: {
     terms: string; privacy: string; cookies: string; statement: string;
     effectiveDateLabel: string; effectiveDatePending: string; contactPrefix: string; backHome: string;
+    teacherTerms: string; schoolTerms: string; chooseTerms: string; teacherTermsDesc: string; schoolTermsDesc: string;
+    versionLabel: string; lastUpdatedLabel: string; onThisPage: string; printPage: string;
+    otherTermsPrefix: string; backToTop: string; tableLabel: string;
   };
   hero: {
     badge: string; headline: string; sub: string;
@@ -264,7 +267,7 @@ export interface CommonTranslations {
     firstName: string; lastName: string; email: string; phone: string;
     subject: string; experience: string; schoolName: string; contactPerson: string;
     city: string; schoolType: string; password: string; confirmPassword: string;
-    termsText: string; termsLink: string; andText: string; privacyLink: string;
+    termsText: string; teacherTermsLink: string; schoolTermsLink: string; newTab: string; andText: string; privacyLink: string;
     back: string; createAccountBtn: string; creating: string;
     alreadyHaveAccount: string; signIn: string; selectPlaceholder: string;
     experience0_1: string; experience2_4: string; experience5_9: string; experience10: string;

@@ -3,11 +3,11 @@
 import Link from "next/link";
 import { useTranslation } from "@/lib/i18n/useTranslation";
 
-type Doc = "terms" | "privacy" | "cookies";
+export type LegalHoldingDoc = "terms" | "teacherTerms" | "schoolTerms" | "privacy" | "cookies";
 
 // Interim page: the real legal text is being finalised. Deliberately states
 // no terms — see docs/QA_FIX_PLAN.md D6.
-export default function LegalHolding({ doc }: { doc: Doc }) {
+export default function LegalHolding({ doc }: { doc: LegalHoldingDoc }) {
   const { t } = useTranslation();
   const l = t.legal;
   return (

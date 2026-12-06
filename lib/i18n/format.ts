@@ -29,6 +29,8 @@ export interface FormatDateOptions {
   month?: "numeric" | "2-digit" | "long" | "short" | "narrow";
   day?: "numeric" | "2-digit";
   year?: "numeric" | "2-digit";
+  /** IANA zone; set "UTC" for date-only values stored at midnight UTC. */
+  timeZone?: string;
 }
 
 /** Gregorian calendar always (Hijri explicitly deferred — Decision 4). */
