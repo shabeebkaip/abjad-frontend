@@ -74,7 +74,17 @@ export default function SchoolsFaq() {
                     </button>
                     {isOpen && (
                       <div id={`faq-schools-panel-${i}`} className="pb-5 pe-4 sm:pe-12">
-                        <p className="text-sm text-gray-500 leading-relaxed">{faq.a}</p>
+                        <p className="text-sm text-gray-500 leading-relaxed">
+                          {faq.a}
+                          {faq.a === t.about.hero.feeNote && (
+                            <>
+                              {" "}
+                              <Link href="/terms/school" className="underline font-medium text-gray-700">
+                                {t.legal.schoolTerms}
+                              </Link>
+                            </>
+                          )}
+                        </p>
                       </div>
                     )}
                   </div>

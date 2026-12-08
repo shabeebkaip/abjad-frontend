@@ -58,7 +58,10 @@ export default function AboutHero() {
               {t.about.hero.sub}
             </p>
             <p className="text-white/50 text-sm leading-relaxed mb-10 max-w-[52ch]">
-              {t.about.hero.feeNote}
+              {t.about.hero.feeNote}{" "}
+              <Link href="/terms/school" className="underline font-medium text-white/80">
+                {t.legal.schoolTerms}
+              </Link>
             </p>
 
             <div className="flex items-center gap-4 flex-wrap">
