@@ -51,7 +51,7 @@ export default function SchoolsDiscover() {
               {t.schoolsPage.discover.sub2}
             </p>
             <Link
-              href="/register"
+              href="/register?role=school"
               className="inline-flex items-center gap-2 font-bold text-sm px-8 py-3.5 rounded-full transition-all hover:-translate-y-0.5 text-white"
               style={{ backgroundColor: "#00799a" }}
             >

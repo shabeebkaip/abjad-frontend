@@ -88,7 +88,7 @@ export default function TeachersHowItWorks() {
               {t.teachersPage.howItWorks.everyoneBody}
             </p>
             <Link
-              href="/register"
+              href="/register?role=teacher"
               className="inline-flex items-center gap-2 font-bold text-sm px-7 py-3.5 rounded-full text-white transition-all hover:opacity-90 hover:-translate-y-0.5"
               style={{ backgroundColor: "var(--brand-primary)" }}
             >

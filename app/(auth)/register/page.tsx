@@ -94,6 +94,9 @@ function RegisterPage() {
   const router = useRouter();
   const searchParams = useSearchParams();
   const rawRole = searchParams.get("role");
+  // No (or invalid) ?role= means we don't know who is signing up: send them to
+  // the role chooser instead of silently showing the teacher form.
+  const hasRole = rawRole === "school" || rawRole === "teacher";
   const role: Role = rawRole === "school" ? "school" : "teacher";
   // Carry ?next= and ?selected= through to /verify-otp so the post-register
   // redirect honours the original intent (typically a checkout page).
@@ -109,6 +112,10 @@ function RegisterPage() {
   const [isLoading, setIsLoading] = useState(false);
   const [apiError, setApiError] = useState("");
   const { sendOtp } = useAuth();
+
+  useEffect(() => {
+    if (!hasRole) router.replace(`/choose-role${forwardQuery}`);
+  }, [hasRole, router, forwardQuery]);
 
   const teacherForm = useForm<TeacherForm>({ resolver: zodResolver(teacherSchema) });
   const schoolForm = useForm<SchoolForm>({ resolver: zodResolver(schoolSchema) });
@@ -195,6 +202,8 @@ function RegisterPage() {
       setIsLoading(false);
     }
   };
+
+  if (!hasRole) return null; // redirecting to /choose-role
 
   return (
     <div className="w-full max-w-sm mx-auto">

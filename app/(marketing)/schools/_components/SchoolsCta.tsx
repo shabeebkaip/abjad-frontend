@@ -49,7 +49,7 @@ export default function SchoolsCta() {
             {t.schoolsPage.cta.ctaStart} <ArrowRight size={16} style={{ transform: isRTL ? "scaleX(-1)" : undefined }} />
           </Link>
           <Link
-            href="/register"
+            href="/register?role=school"
             className="inline-flex items-center gap-2 bg-white/12 border border-white/25 text-white font-semibold text-sm px-7 py-4 rounded-full hover:bg-white/20 transition-all"
           >
             {t.schoolsPage.cta.ctaSignUp}

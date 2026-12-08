@@ -15,7 +15,11 @@ export default function ChooseRolePage() {
   const [role, setRole] = useState<Role>("teacher");
 
   const handleContinue = () => {
-    router.push(`/register?role=${role}`);
+    // Carry ?next= / ?selected= (e.g. a checkout intent) through to the form.
+    const qs = new URLSearchParams(window.location.search);
+    const fwd = new URLSearchParams({ role });
+    for (const k of ["next", "selected"]) { const v = qs.get(k); if (v) fwd.set(k, v); }
+    router.push(`/register?${fwd.toString()}`);
   };
 
   return (
